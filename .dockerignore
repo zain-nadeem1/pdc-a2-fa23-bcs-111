@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!app/
+!app/main.py
+!app/requirements.txt
+!artifacts/
+!artifacts/model.pt
+!artifacts/metrics.json
